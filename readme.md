@@ -34,7 +34,11 @@ A simple and efficient desktop application for time management using the Pomodor
 
 4.  **Build for production (optional):**
     ```bash
-    go build -ldflags="-s -w" .
+    # For Linux/macOS
+    go build -ldflags="-s -w" -o pomodoro .
+
+    # For Windows
+    go build -ldflags="-s -w" -o pomodoro.exe .
     ```
 
 ## Usage
